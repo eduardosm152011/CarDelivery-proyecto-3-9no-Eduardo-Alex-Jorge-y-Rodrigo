@@ -13,32 +13,13 @@ const autos = [
     ["Cibertrocka", "una milqui y 1000000$ MXN (al dia)"]
 ];
 
-const app = document.getElementById("app");
+const listaAutos = document.getElementById("autos-lista");
 
-if (app) {
-    const articulos = autos.map(([modelo, precio]) => `
+if (listaAutos) {
+    listaAutos.innerHTML = autos.map(([modelo, precio]) => `
         <article>
             <h2>${modelo}</h2>
             <p>Precio: ${precio}</p>
         </article>
     `).join("");
-
-    app.innerHTML = `
-        <header>
-            <h1>CarDelivery</h1>
-            <p>Venta de Carros</p>
-            <p>Ofrecemos distintas variaciones de carros para tu propia comodidad</p>
-        </header>
-        <main>
-            <section>
-                <h2>Carros disponibles en venta</h2>
-                ${articulos}
-            </section>
-        </main>
-        <footer>
-            <h2>Llama a:</h2>
-            <p>Correo: CarDelivery@gmail.com</p>
-            <p>Número: +52 667 491 6359</p>
-        </footer>
-    `;
 }

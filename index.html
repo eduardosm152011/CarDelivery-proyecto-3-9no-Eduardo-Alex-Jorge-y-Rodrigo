@@ -4,10 +4,71 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CarDelivery</title>
-    <link rel="stylesheet" href="css/estilos.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        header {
+            background-color: navy;
+            color: rgb(245, 243, 241);
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: navy;
+        }
+
+        article {
+            background-color: white;
+            border: 2px solid navy;
+            width: 300px;
+            margin: 10px;
+            padding: 10px;
+            display: inline-block;
+            text-align: center;
+        }
+
+        section {
+            text-align: center;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        footer h2 {
+            color: white;
+        }
+    </style>
+    <script src="js/app.js" defer></script>
 </head>
 <body>
-    <div id="app"></div>
-    <script src="js/app.js"></script>
+    <header>
+        <h1>CarDelivery</h1>
+        <p>Venta de Carros</p>
+        <p>Ofrecemos distintas variaciones de carros para tu propia comodidad</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Carros disponibles en venta</h2>
+            <div id="autos-lista"></div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Llama a:</h2>
+        <p>Correo: CarDelivery@gmail.com</p>
+        <p>Número: +52 667 491 6359</p>
+    </footer>
 </body>
 </html>
